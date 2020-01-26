@@ -24,6 +24,8 @@ Faser
 ** Look up the theme in dictonaries
 ** Explore different translations of the word, and whether the theme has double meaning in other languages.
 * Discuss
+** Pro/Con per design koncept
+** Realistisk tids- og risiko-vurdering.
 * Experiment
 * Solidify
 
