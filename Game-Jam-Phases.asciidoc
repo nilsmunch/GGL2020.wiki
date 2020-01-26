@@ -7,13 +7,14 @@ Faser
 - Check udstyr, læg beskadige ting til side, informer team om manglende eller glemte ting
 
 # ThemeReveal
- - GitHub opret repository
- - Opret Error reporting
- * Brainstorm
-   - Get together
- - Discuss
- - Experiment
- - Solidify
+
+* GitHub opret repository
+* Opret Error reporting
+* Brainstorm
+** Get together
+* Discuss
+* Experiment
+* Solidify
 
 # PostJam
 - Highfives!
