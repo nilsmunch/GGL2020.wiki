@@ -1,7 +1,11 @@
 Faser
 
 # Prep
- - Pakning
+* Planlæg transport
+* Planlæg hvad du ønsker at medbringe
+* Check vejrudsigt for hele jammens forløb
+* Check det planlagte udstyr om det virker, og om der er nogle skrøbeligheder der skal holdes øje med.
+* Pakning
 
 # Landfall
 - Check udstyr, læg beskadige ting til side, informer team om manglende eller glemte ting
