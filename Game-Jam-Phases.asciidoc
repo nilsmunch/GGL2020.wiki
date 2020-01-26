@@ -9,10 +9,11 @@ Faser
 # ThemeReveal
  - GitHub opret repository
  - Opret Error reporting
- - ## Brainstorm
- - ### Discuss
- - ## Experiment
- - ## Solidify
+ - Brainstorm
+ - - Get together
+ - Discuss
+ - Experiment
+ - Solidify
 
 # PostJam
 - Highfives!
