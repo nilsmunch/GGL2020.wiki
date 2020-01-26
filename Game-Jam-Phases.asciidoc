@@ -10,7 +10,10 @@ Faser
 * Oplad mobil devices o.lign.
 
 # Landfall
-- Check udstyr, læg beskadige ting til side, informer team om manglende eller glemte ting
+* Find siddeplads.
+* Check lokal setup af strøm/internet.
+* Identificer værter, teknisk assistance og evt. sikkerhedspersonale.
+* Check udstyr, læg beskadige ting til side, informer team om manglende eller glemte ting.
 
 # ThemeReveal
 
@@ -21,6 +24,9 @@ Faser
 * Discuss
 * Experiment
 * Solidify
+
+# Production
+* Opret side på itch.io.
 
 # PostJam
 - Highfives!
