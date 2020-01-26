@@ -9,7 +9,7 @@ Faser
 # ThemeReveal
  - GitHub opret repository
  - Opret Error reporting
- - Brainstorm
+ * Brainstorm
    - Get together
  - Discuss
  - Experiment
@@ -17,3 +17,6 @@ Faser
 
 # PostJam
 - Highfives!
+
+# Arrive home
+- Check udstyr, læg beskadige ting til side, informer team om manglende eller glemte ting
