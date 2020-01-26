@@ -10,7 +10,7 @@ Faser
  - GitHub opret repository
  - Opret Error reporting
  - Brainstorm
- - - Get together
+   - Get together
  - Discuss
  - Experiment
  - Solidify
