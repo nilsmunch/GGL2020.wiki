@@ -6,6 +6,8 @@ Faser
 * Check vejrudsigt for hele jammens forløb
 * Check det planlagte udstyr om det virker, og om der er nogle skrøbeligheder der skal holdes øje med.
 * Pakning
+* Planlægning af mad
+* Oplad mobil devices o.lign.
 
 # Landfall
 - Check udstyr, læg beskadige ting til side, informer team om manglende eller glemte ting
