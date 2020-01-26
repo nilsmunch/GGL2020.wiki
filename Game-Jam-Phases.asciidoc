@@ -20,7 +20,9 @@ Faser
 * GitHub opret repository
 * Opret Error reporting
 * Brainstorm
-** Get together
+** Bring paper, note every suggestion
+** Look up the theme in dictonaries
+** Explore different translations of the word, and whether the theme has double meaning in other languages.
 * Discuss
 * Experiment
 * Solidify
