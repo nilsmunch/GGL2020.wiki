@@ -1,7 +1,14 @@
 Faser
 
 # Prep
+ - Pakning
 
 # Landfall
+- Check udstyr, læg beskadige ting til side, informer team om manglende eller glemte ting
 
 # ThemeReveal
+ - GitHub opret repository
+ - Opret Error reporting
+
+# PostJam
+- Highfives!
