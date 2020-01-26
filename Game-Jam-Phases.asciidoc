@@ -16,6 +16,7 @@ Faser
 * Check lokal setup af strøm/internet.
 * Identificer værter, teknisk assistance og evt. sikkerhedspersonale.
 * Check udstyr, læg beskadige ting til side, informer team om manglende eller glemte ting.
+* Check lokal sikkerhedsniveau.
 
 # ThemeReveal
 
