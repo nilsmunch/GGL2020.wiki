@@ -6,6 +6,7 @@ Faser
 * Check vejrudsigt for hele jammens forløb
 * Check det planlagte udstyr om det virker, og om der er nogle skrøbeligheder der skal holdes øje med.
 * Pakning
+** Overvej sutsko eller alternativt fodtøj indendørs.
 * Planlægning af mad
 * Oplad mobil devices o.lign.
 
