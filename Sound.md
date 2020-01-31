@@ -1,3 +1,4 @@
+# **General sound ideas, concepts.**
 
 
 Old, Broken, Factory
@@ -5,32 +6,39 @@ Ambiance:
 Humming? Other defective/broken robots talking in the background? Broken/rusty equipment, Background PA Announcements, general factory Noise 
 
 
-Hindrences:
+Hindrances:
 Piston, Rusty/broken, scraping
-Security door, Rusty/broken, scraping, security clearence
- - Please Confirm 
+Security door, Rusty/broken, scraping, security clearance
+ - Please Confirm Identety
  - Unable to Confirm, Access Denied
  - Access Denied
  - Access Granted
 
 
 
-Charecters:
+Characters:
 Main, Robot.
 
 Movement: 
-Leg dependant? Clonky/Rusty depending on quality.
+Leg dependant? Clunky/Rusty depending on quality/state.
+
 
 Suppressed sound: 
-One/broken Ear Mod equiped? Muffled but still somewhat audiable, unable to tell direction of sound? Mono Track ear dependant?
+One/broken Ear Mod equipped? Muffled but still somewhat audible, unable to tell direction of sound? Make all sound Mono?
 
 Affected hearing: 
-Eqipping/Unequiped Ear mods? Slight disoriantation?
-Fade effect, scratces? Static? Sound Peaks distrotion but at low volume 
+Equipping/Unequipped Ear mods? Slight disorientation?
+Fade effect, scratches? Static? Sound Peaks distortion but at low volume 
 
 Silence: 
 Both Ear mods uninstalled.
-Make sound more visual/feelable?
+Make sound more visual/feel able?
+
+Grunts:
+
+Ouch!:
+- *Pained Noise*
+- *Paper Ripping sound*
 
 No can do: 
 If Speaker+Ear('s) are installed
@@ -42,11 +50,17 @@ If Speaker+Ear('s) are installed
 
 Side, mainly Robots? - 
 Silence: They are broken after all.
+- ...
 Movement: Leg dependant?
+- SFX
 Grunts: Do we want them to be this human?
-Ouch!: Our actions have consequenses, painful ones...
 
+Ouch!: Our actions have consequences, painful ones...
+- *Pained Noise*
 
 
 
 Defect, 2nd voice program/personality?
+Findable, recordings? Other Robot's Mods, steal?  - Multiple voices
+
+Narrator 
