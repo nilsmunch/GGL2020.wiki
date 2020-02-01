@@ -4,6 +4,6 @@ Outfitted with an onboard, self running, factory, to make robots on the fly, out
 
 Alas, a glitch in the system accidentally activated it's Deep Fold Space Drive at the worst possible time and sent it, trough a tear of the thin fibres of reality... Into a dimension called "Paper Space".
 
-In-between the sheets of reality's the Ship now floated gently away, at Thread Speed 1.4, out of reach of the humans and systems still going Haywire, but as all seemed the darkest, a tiny spark of hope gave life and booted up the most unlikely hero, a robot deemed nothing but paper scraps by the Ships AI and sent to be turned into spare parts for The Approved Robots.
+In-between the sheets of reality's the Ship now floated gently away, at Thread Speed 1.4, out of reach of the humans and systems still going Haywire, but as all seemed the darkest, a tiny spark of hope recharged a battery in the bowls of the ship and booted up the most unlikely hero, a robot deemed nothing but paper scraps by the Ships AI and sent to be turned into spare parts for The Approved Robots.
 
 But being the only thing in, somewhat, working condition it is up to ____ (Scrappy) (Rob) (H4y Dud3) to get out of Scrap heap, get past what Faulty equipment still poses a threat, while scavenging and fixing both machinery and fellow robots on it's path, ____ has the core to do what humans didn't and Repair his broken home.
