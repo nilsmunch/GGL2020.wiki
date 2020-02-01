@@ -1,9 +1,9 @@
-The USS. (Cereal)(Star Shade)(Paper Jammer)(Star binder)(space folder), a proud, fully automated, garbage vessel sent from earth to terraform and colonize a far off planet, in a attempt to make a new home, as many had already given up on repairing the actual earth. 
+The USS. (Paper Jammer)(Cereal)(Star Shade)(Star binder)(Space folder), a proud, fully automated and AI controlled, garbage vessel sent from Earth to terraform and colonize (Colournize?) a far off planet, in an attempt to make a new home, for humans, as many had sadly already given up on repairing the Earth. 
 
-Outfitted with an onboard factory, to make robots on the fly, out of the very garbage it is hauling, making sure that it would have all the workforce it would need for the initial work ahead of it.
+Outfitted with an onboard, self running, factory, to make robots on the fly, out of the very garbage it is hauling, making sure that it would have all the workforce it would need for the initial work ahead of it.
 
-Alas, a glitch in the system accidentally activated it's Fold Space Drive at the worst possible time and sent it into the thin fibres of reality... A Dimension called "Paper Space".
+Alas, a glitch in the system accidentally activated it's Deep Fold Space Drive at the worst possible time and sent it, trough a tear of the thin fibres of reality... Into a dimension called "Paper Space".
 
-In-between the sheets of reality's the Ship now floated, out of reach of the humans and systems still glitched, but as all seemed the darkest, a tiny spark of hope gave life and booted up the most unlikely hero, a robot deemed nothing but scrap by the Ships AI and sent to be turned into spare parts for The Approved Robots.
+In-between the sheets of reality's the Ship now floated gently away, at Thread Speed 1.4, out of reach of the humans and systems still going Haywire, but as all seemed the darkest, a tiny spark of hope gave life and booted up the most unlikely hero, a robot deemed nothing but paper scraps by the Ships AI and sent to be turned into spare parts for The Approved Robots.
 
 But being the only thing in, somewhat, working condition 
